@@ -1,3 +1,36 @@
+# OmniDocQA · 产品手册与故障查询
+
+当前工作台使用 Vue 3、Vite 和 Nuxt UI，支持产品与版本筛选、技术问答、手册搜索和原文核对。财报问答和 SEC 查询已从 API 入口移除。旧财务模块保留为未挂载源码。
+
+- [Figma 在线评审](https://www.figma.com/design/Ux1Hq58biyCXPSl9HOD1aP?node-id=2-2) · [桌面首页](https://www.figma.com/design/Ux1Hq58biyCXPSl9HOD1aP?node-id=3-28) · [回答与原文核对](https://www.figma.com/design/Ux1Hq58biyCXPSl9HOD1aP?node-id=3-742) · [全部画板索引](design/support-v02/README.md)
+
+- [Figma 设计稿与网页截图并排评审](https://www.figma.com/design/Ux1Hq58biyCXPSl9HOD1aP?node-id=12-519) · [桌面网页逐页核对记录](docs/support-desktop-review.md) · [启动工作台和连接本地大模型](docs/support-workbench.md)
+
+- [产品调研与验收任务](docs/SUPPORT_PRODUCT_RESEARCH_v01.md)
+- [设计稿](design/support-v01/README.md)
+- [支持服务架构](docs/PRODUCT_SUPPORT_ARCHITECTURE_v01.md)
+- [本地知识库与检索](docs/SUPPORT_REFERENCE.md)
+
+使用 Python 3.11+、Node.js 22.12+ 和可信的本地手册索引。先安装依赖和构建页面，再启动本机服务。
+
+```sh
+python -m pip install -r requirements-support.txt
+npm --prefix src/support-web ci
+npm --prefix src/support-web run build
+python src/start_fastapi.py
+```
+
+访问 http://127.0.0.1:8000/ 进入工作台，接口说明在 /docs。GET /agent/api/support/products 返回产品和文档版本。POST /agent/api/support/ask 示例为下方 JSON。
+
+```json
+{"product":"PowerStore","release":"5.x","question":"怎么创建卷？"}
+```
+
+资料默认在仓库同级的 reference/OmniDocQA，或用 SUPPORT_REFERENCE_DIR 指向已建索引目录。第三方资料不随仓库发布。按[工作台指南](docs/support-workbench.md)建立向量索引并连接本地模型，以启用 BM25 与向量混合检索、RRF 融合、交叉编码器重排和带引用的生成式问答。未连接大模型时只展示证据。服务未提供生产鉴权。
+
+<details>
+<summary>历史架构与旧版使用说明（已停用，不作为当前启动指南）</summary>
+
 # OmniDocQA：多模态文档问答与评测平台
 
 > 原名 RAGAS-FINANCE / FinanceRAG，起步于 SEC 财报问答，现已泛化为通用的多模态文档 RAG + 评测闭环平台。
@@ -243,3 +276,5 @@ pytest tests/integration_tests                          # 需要运行中的服�
 ## License
 
 MIT
+
+</details>

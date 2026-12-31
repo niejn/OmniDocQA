@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<rect x="0" y="0" width="1440" height="960" rx="0" fill="#F6F6F1" stroke="none"/>
+<g id="S01-Global-navigation">
+<rect x="0" y="0" width="1440" height="82" rx="0" fill="#FFFFFF" stroke="none"/>
+<line x1="0" y1="82" x2="1440" y2="82" stroke="#DBE1D9" stroke-width="1"/>
+<g transform="translate(64 26) scale(1.1666666666666667)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+<text x="103" y="49" font-size="23" fill="#192F2B" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">OmniDocQA</text>
+<line x1="286" y1="27" x2="286" y2="55" stroke="#DBE1D9" stroke-width="1"/>
+<text x="316" y="48" font-size="16" fill="#096554" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">知识检索</text>
+<text x="431" y="48" font-size="16" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">文档目录</text>
+<text x="544" y="48" font-size="16" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">收藏夹</text>
+<line x1="316" y1="81" x2="381" y2="81" stroke="#096554" stroke-width="3"/>
+<g transform="translate(1183 31) scale(0.75)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" />
+  <path d="M3 3v5h5" />
+  <path d="M12 7v5l4 2" /></g>
+<text x="1212" y="46" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">历史记录</text>
+<circle cx="1346" cy="41" r="19" fill="#E8F4EE" stroke="none"/>
+<text x="1346" y="46" font-size="14" fill="#096554" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">林</text>
+</g>
+<g id="S02-Search-query">
+<rect x="0" y="83" width="1440" height="215" rx="0" fill="#E9EFE7" stroke="none"/>
+<text x="77" y="143" font-size="32" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">查产品，找答案。</text>
+<text x="382" y="140" font-size="15" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">使用型号、错误代码或故障现象，定位对应版本的手册。</text>
+<rect x="76" y="172" width="1288" height="71" rx="12" fill="#FFFFFF" stroke="#9EB6AB"/>
+<g transform="translate(99 195) scale(0.9583333333333334)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+  <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+  <line x1="6" x2="6.01" y1="6" y2="6" />
+  <line x1="6" x2="6.01" y1="18" y2="18" /></g>
+<text x="137" y="214" font-size="17" fill="#192F2B" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">HPE Alletra 9000</text>
+<g transform="translate(310 197) scale(0.8333333333333334)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6" /></g>
+<line x1="350" y1="189" x2="350" y2="227" stroke="#DBE1D9" stroke-width="1"/>
+<g transform="translate(373 197) scale(0.875)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" /></g>
+<text x="410" y="215" font-size="18" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">Windows Server 2022 端口回切时 I/O 暂停约 30 秒，哪一版修复了？</text>
+<rect x="1214" y="182" width="140" height="51" rx="8" fill="#096554" stroke="none"/>
+<text x="1284" y="214" font-size="16" fill="#FFFFFF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">搜索手册</text>
+<text x="376" y="278" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">资料类型</text>
+<text x="459" y="278" font-size="14" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">全部</text>
+<g transform="translate(495 263) scale(0.7083333333333334)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></g>
+<line x1="536" y1="262" x2="536" y2="281" stroke="#DBE1D9" stroke-width="1"/>
+<text x="568" y="278" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">系统版本</text>
+<text x="648" y="278" font-size="14" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">不限版本</text>
+<g transform="translate(720 263) scale(0.7083333333333334)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></g>
+</g>
+<g id="S03-Product-switcher-expanded">
+<rect x="79" y="258" width="264" height="410" rx="12" fill="#DBE3DB" stroke="none"/>
+<rect x="76" y="252" width="264" height="410" rx="12" fill="#FFFFFF" stroke="#C9D8CE"/>
+<rect x="92" y="269" width="232" height="41" rx="6" fill="#F5F7F4" stroke="#DBE1D9"/>
+<g transform="translate(105 281) scale(0.7083333333333334)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" /></g>
+<text x="132" y="295" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">查找产品</text>
+<text x="97" y="343" font-size="13" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">企业存储</text>
+<rect x="89" y="356" width="238" height="40" rx="6" fill="#E6F4ED" stroke="none"/>
+<g transform="translate(298 367) scale(0.7083333333333334)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5" /></g>
+<g transform="translate(102 367) scale(0.7083333333333334)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="2" y1="12" y2="12" />
+  <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+  <line x1="6" x2="6.01" y1="16" y2="16" />
+  <line x1="10" x2="10.01" y1="16" y2="16" /></g>
+<text x="131" y="382" font-size="15" fill="#096554" font-family="Arial, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">HPE Alletra 9000</text>
+<g transform="translate(102 411) scale(0.7083333333333334)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="2" y1="12" y2="12" />
+  <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+  <line x1="6" x2="6.01" y1="16" y2="16" />
+  <line x1="10" x2="10.01" y1="16" y2="16" /></g>
+<text x="131" y="426" font-size="15" fill="#192F2B" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">Dell PowerStore</text>
+<g transform="translate(102 455) scale(0.7083333333333334)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="22" x2="2" y1="12" y2="12" />
+  <path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z" />
+  <line x1="6" x2="6.01" y1="16" y2="16" />
+  <line x1="10" x2="10.01" y1="16" y2="16" /></g>
+<text x="131" y="470" font-size="15" fill="#192F2B" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">HPE MSA 2070/2072</text>
+<g transform="translate(102 499) scale(0.7083333333333334)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3" />
+  <path d="M3 5V19A9 3 0 0 0 21 19V5" />
+  <path d="M3 12A9 3 0 0 0 21 12" /></g>
+<text x="131" y="514" font-size="15" fill="#192F2B" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">NetApp ONTAP</text>
+<line x1="96" y1="544" x2="319" y2="544" stroke="#DBE1D9" stroke-width="1"/>
+<text x="98" y="576" font-size="13" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">开源软件</text>
+<g transform="translate(102 599) scale(0.75)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2" /></g>
+<text x="131" y="614" font-size="15" fill="#192F2B" font-family="Arial, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">Prometheus</text>
+<rect x="241" y="592" width="72" height="28" rx="6" fill="#EFF2EE" stroke="none"/>
+<text x="277.0" y="610.42" font-size="13" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">3.0.1</text>
+<text x="97" y="694" font-size="13" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">选择后将重新核对版本和资料。</text>
+</g>
+<g id="S04-Knowledge-result">
+<text x="376" y="348" font-size="17" fill="#096554" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">综合回答</text>
+<text x="500" y="348" font-size="17" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">文档检索</text>
+<line x1="375" y1="365" x2="1364" y2="365" stroke="#DBE1D9" stroke-width="1"/>
+<line x1="375" y1="364" x2="443" y2="364" stroke="#096554" stroke-width="3"/>
+<g transform="translate(1212 332) scale(0.75)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="21" x2="14" y1="4" y2="4" />
+  <line x1="10" x2="3" y1="4" y2="4" />
+  <line x1="21" x2="12" y1="12" y2="12" />
+  <line x1="8" x2="3" y1="12" y2="12" />
+  <line x1="21" x2="16" y1="20" y2="20" />
+  <line x1="12" x2="3" y1="20" y2="20" />
+  <line x1="14" x2="14" y1="2" y2="6" />
+  <line x1="8" x2="8" y1="10" y2="14" />
+  <line x1="16" x2="16" y1="18" y2="22" /></g>
+<text x="1242" y="347" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">按相关性排序</text>
+<rect x="375" y="389" width="989" height="286" rx="12" fill="#FFFFFF" stroke="#DBE1D9"/>
+<rect x="403" y="415" width="94" height="28" rx="5" fill="#E1F2E9" stroke="none"/>
+<text x="450.0" y="433.42" font-size="13" fill="#096554" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">修复版本</text>
+<text x="402" y="502" font-size="51" fill="#096554" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">9.5.28</text>
+<text x="573" y="497" font-size="22" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">HPE 公告确认，此版本已修复该问题。</text>
+<line x1="403" y1="527" x2="1335" y2="527" stroke="#DBE1D9" stroke-width="1"/>
+<text x="404" y="564" font-size="15" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">适用条件</text>
+<text x="512" y="564" font-size="15" fill="#405851" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">Alletra 9000 主机端口回切时出现短暂停顿，公告提到 Windows Server 2019 和 2022。</text>
+<text x="404" y="602" font-size="15" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">建议核查</text>
+<text x="512" y="602" font-size="15" fill="#405851" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">先确认主机适配器型号及当前存储系统版本，再核对升级说明。</text>
+<g transform="translate(404 629) scale(0.7083333333333334)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g>
+<text x="430" y="644" font-size="14" fill="#096554" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">引用 1  ·  HPE 客户公告</text>
+<g transform="translate(1178 627) scale(0.7083333333333334)" fill="none" stroke="#60716B" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+  <line x1="4" x2="4" y1="22" y2="15" /></g>
+<text x="1205" y="642" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">反馈引用问题</text>
+</g>
+<g id="S05-Source-document">
+<text x="376" y="721" font-size="18" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">引用来源</text>
+<text x="495" y="721" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">1 份文档</text>
+<rect x="375" y="744" width="989" height="173" rx="10" fill="#FFFFFF" stroke="#DBE1D9"/>
+<rect x="375" y="744" width="5" height="173" rx="2" fill="#096554" stroke="none"/>
+<g transform="translate(402 769) scale(0.9166666666666666)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g>
+<text x="441" y="789" font-size="18" fill="#192F2B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">HPE Alletra Storage 9000 端口回切时的 I/O 暂停</text>
+<text x="441" y="821" font-size="14" fill="#60716B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">公告 a00138814en_us    ·    修订版 4    ·    2025 年 1 月 21 日</text>
+<rect x="441" y="843" width="748" height="48" rx="5" fill="#F3F6F1" stroke="none"/>
+<text x="458" y="873" font-size="16" fill="#36574E" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">This issue has been addressed with Alletra 9000 version 9.5.28.</text>
+<text x="1220" y="789" font-size="14" fill="#096554" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">查看原文</text>
+<g transform="translate(1302 773) scale(0.75)" fill="none" stroke="#096554" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10" />
+  <path d="M7 17 17 7" /></g>
+</g>
+</svg>

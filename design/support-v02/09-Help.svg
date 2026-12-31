@@ -1,0 +1,260 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<g id="09-Help">
+<g id="Navigation">
+<rect x="0" y="0" width="1440" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<line x1="0" y1="71" x2="1440" y2="71" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M29.4 29.7L42.5 23.9L55.5 29.7L42.5 35.5ZM29.4 35.5L42.5 41.3L55.5 35.5M29.4 41.3L42.5 47.1L55.5 41.3" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="69" y="45" font-family="Arial" font-size="23" font-weight="700" fill="#163C84">OmniDocQA</text>
+<line x1="218" y1="25" x2="218" y2="47" stroke="#E2E8F0" stroke-width="1"/>
+<text x="240" y="42" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#58697F">产品技术支持</text>
+<text x="432" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#1D4ED8">技术问答</text>
+<rect x="425" y="68" width="78" height="3" rx="1" fill="#FCAE18" stroke="none" stroke-width="1" opacity="1"/>
+<text x="554" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#334155">产品手册</text>
+<circle cx="1173" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1173 31V36L1177 38" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1193" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">本次记录</text>
+<line x1="1273" y1="26" x2="1273" y2="46" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="1308" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1305 33Q1305 30 1308 30Q1311 30 1311 33Q1311 35 1308 36V37M1308 41V41.2" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1328" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">使用说明</text>
+</g>
+<g id="Start">
+<text x="188" y="191" font-family="Microsoft YaHei" font-size="36" font-weight="700" fill="#0F172A">查手册，定位产品故障</text>
+<text x="189" y="230" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#58697F">选择产品和版本，输入故障现象、事件编号或报错原文。</text>
+<g id="ManualIllustration">
+<circle cx="967" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="967" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="967" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="967" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="967" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="967" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="967" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="981" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="995" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="995" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="995" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="995" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="995" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="995" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="995" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1009" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1009" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1009" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1009" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1009" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1009" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1009" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1023" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1023" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1023" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1023" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1023" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1023" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1023" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1037" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1037" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1037" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1037" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1037" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1037" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1037" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1051" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1051" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1051" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1051" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1051" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1051" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1051" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1065" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1079" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1079" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1079" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1079" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1079" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1079" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1079" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1093" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1093" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1093" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1093" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1093" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1093" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1093" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1107" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1107" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1107" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1107" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1107" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1107" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1107" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1121" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1121" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1121" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1121" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1121" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1121" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1121" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1135" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1135" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1135" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1135" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1135" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1135" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1135" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1149" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1149" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1149" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1149" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1149" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1149" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1149" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1163" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1163" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1163" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1163" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1163" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1163" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1163" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1177" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1177" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1177" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1177" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1177" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1177" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1177" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1191" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1191" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1191" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1191" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1191" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1191" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1191" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1205" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1205" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1205" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1205" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1205" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1205" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1205" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1219" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1219" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1219" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1219" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1219" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1219" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1219" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1233" cy="154" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1233" cy="168" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1233" cy="182" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1233" cy="196" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1233" cy="210" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1233" cy="224" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<circle cx="1233" cy="238" r="1" fill="#ADC6E9" stroke="none" stroke-width="1"/>
+<path d="M1032 172l74 -25l86 28v10l-73 28l-87 -30z" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" fill="#C8DAFC"/>
+<path d="M1032 172l87 30l73 -27M1119 202v10" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" fill="none"/>
+<circle cx="1043" cy="181" r="1.7" fill="#FCAE18" stroke="none" stroke-width="1"/>
+<circle cx="1049" cy="183" r="1.7" fill="#163C84" stroke="none" stroke-width="1"/>
+<circle cx="1055" cy="185" r="1.7" fill="#163C84" stroke="none" stroke-width="1"/>
+<path d="M1051 171l56 -18l30 10l-54 19z" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" fill="#EAF1FF"/>
+<path d="M1032 153l74 -25l86 28v10l-73 28l-87 -30z" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" fill="#C8DAFC"/>
+<path d="M1032 153l87 30l73 -27M1119 183v10" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" fill="none"/>
+<circle cx="1043" cy="162" r="1.7" fill="#FCAE18" stroke="none" stroke-width="1"/>
+<circle cx="1049" cy="164" r="1.7" fill="#163C84" stroke="none" stroke-width="1"/>
+<circle cx="1055" cy="166" r="1.7" fill="#163C84" stroke="none" stroke-width="1"/>
+<path d="M1051 152l56 -18l30 10l-54 19z" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" fill="#EAF1FF"/>
+<path d="M1032 134l74 -25l86 28v10l-73 28l-87 -30z" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" fill="#FFFFFF"/>
+<path d="M1032 134l87 30l73 -27M1119 164v10" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" fill="none"/>
+<circle cx="1043" cy="143" r="1.7" fill="#FCAE18" stroke="none" stroke-width="1"/>
+<circle cx="1049" cy="145" r="1.7" fill="#163C84" stroke="none" stroke-width="1"/>
+<circle cx="1055" cy="147" r="1.7" fill="#163C84" stroke="none" stroke-width="1"/>
+<path d="M1051 133l56 -18l30 10l-54 19z" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.3" fill="#EAF1FF"/>
+<circle cx="1189" cy="212" r="22" fill="#FFFFFF" stroke="#163C84" stroke-width="2"/>
+<circle cx="1187.05" cy="210.05" r="8.450000000000001" fill="none" stroke="#1D4ED8" stroke-width="1.65"/>
+<path d="M1192.9 215.9L1199.4 222.4" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+</g>
+<rect x="188" y="278" width="1064" height="207" rx="18" fill="#DDE6F3" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="188" y="272" width="1064" height="209" rx="16" fill="#FFFFFF" stroke="#B8CDEE" stroke-width="1" opacity="1"/>
+<g id="ManualScope">
+<rect x="216" y="297" width="230" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M231.8 310.7H246.2V316.1H231.8ZM231.8 318.8H246.2V324.2H231.8ZM234.5 313.4H235.4M234.5 321.5H235.4" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="259" y="323" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">Dell PowerStore</text>
+<path d="M420 316L425 321L430 316" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="456" y="297" width="182" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="470" y="322" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">版本</text>
+<text x="513" y="323" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">4.0.1.3</text>
+<path d="M613 316L618 321L623 316" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="657" y="322" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">清除筛选</text>
+</g>
+<text x="216" y="388" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#748297">例如，上传支持材料时找不到数据收集路径，该怎么办？</text>
+<circle cx="224" cy="439" r="6.800000000000001" fill="none" stroke="#58697F" stroke-width="1.65"/>
+<path d="M221.6 436.6Q221.6 434.2 224 434.2Q226.4 434.2 226.4 436.6Q226.4 438.2 224 439V439.8M224 443V443.2" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="241" y="445" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">请勿输入密码、密钥或个人信息</text>
+<text x="976" y="444" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">Ctrl + Enter</text>
+<rect x="1088" y="417" width="136" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<path d="M1111 443.3V430.7M1105.6 436.1L1111 430.7L1116.4 436.1" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1130" y="443" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">提交问题</text>
+</g>
+<g id="Examples">
+<rect x="188" y="550" width="4" height="18" rx="2" fill="#FCAE18" stroke="none" stroke-width="1" opacity="1"/>
+<text x="202" y="566" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#0F172A">示例问题</text>
+<rect x="188" y="594" width="1064" height="246" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<rect x="214" y="614" width="74" height="26" rx="6" fill="#F1F5FC" stroke="none" stroke-width="1" opacity="1"/>
+<text x="224" y="632" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#163C84">操作指南</text>
+<text x="320" y="633" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#0F172A">如何创建卷？</text>
+<text x="939" y="633" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">Dell PowerStore</text>
+<path d="M1197.6 632.4L1208.4 621.6M1199.4 621.6H1208.4V630.6" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<line x1="212" y1="656" x2="1228" y2="656" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="214" y="674" width="74" height="26" rx="6" fill="#F1F5FC" stroke="none" stroke-width="1" opacity="1"/>
+<text x="224" y="692" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#163C84">版本核对</text>
+<text x="320" y="693" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#0F172A">MDT-272231 属于已解决的问题吗？</text>
+<text x="939" y="693" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">Dell PowerStore</text>
+<path d="M1197.6 692.4L1208.4 681.6M1199.4 681.6H1208.4V690.6" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<line x1="212" y1="716" x2="1228" y2="716" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="214" y="734" width="74" height="26" rx="6" fill="#F1F5FC" stroke="none" stroke-width="1" opacity="1"/>
+<text x="224" y="752" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#163C84">事件对照</text>
+<text x="320" y="753" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#0F172A">创建磁盘组失败，事件 6.3 和 6.4 有什么区别？</text>
+<text x="939" y="753" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">HPE MSA 2070/2072</text>
+<path d="M1197.6 752.4L1208.4 741.6M1199.4 741.6H1208.4V750.6" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<line x1="212" y1="776" x2="1228" y2="776" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="214" y="794" width="74" height="26" rx="6" fill="#F1F5FC" stroke="none" stroke-width="1" opacity="1"/>
+<text x="224" y="812" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#163C84">采集配置</text>
+<text x="320" y="813" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#0F172A">如何设置 fallback_scrape_protocol？</text>
+<text x="939" y="813" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">Prometheus</text>
+<path d="M1197.6 812.4L1208.4 801.6M1199.4 801.6H1208.4V810.6" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+</g>
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#081833" stroke="none" stroke-width="0" opacity="0.29"/>
+<rect x="409" y="193" width="622" height="536" rx="16" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="448" y="254" font-family="Microsoft YaHei" font-size="25" font-weight="700" fill="#0F172A">使用说明</text>
+<path d="M975 236L987 248M975 248L987 236" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="449" y="293" width="30" height="26" rx="6" fill="#EAF1FF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="459" y="311" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#1D4ED8">1</text>
+<text x="494" y="312" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#0F172A">选择资料范围</text>
+<text x="494" y="343" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">按产品和手册版本筛选。跨版本比较请分别查询。</text>
+<rect x="449" y="383" width="30" height="26" rx="6" fill="#EAF1FF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="459" y="401" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#1D4ED8">2</text>
+<text x="494" y="402" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#0F172A">提问或搜索</text>
+<text x="494" y="433" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">技术问答生成带引用的回答，产品手册只搜索原文。</text>
+<rect x="449" y="473" width="30" height="26" rx="6" fill="#EAF1FF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="459" y="491" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#1D4ED8">3</text>
+<text x="494" y="492" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#0F172A">核实引用</text>
+<text x="494" y="523" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">点击编号查看条目和原文。设备变更前先核实适用条件。</text>
+<rect x="448" y="561" width="544" height="75" rx="9" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<text x="466" y="591" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">每轮提问相互独立，仅在本次页面保留历史。</text>
+<text x="466" y="617" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">请勿粘贴密码、密钥或其他敏感信息。</text>
+<rect x="907" y="664" width="85" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<text x="923" y="690" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">知道了</text>
+</g>
+</svg>

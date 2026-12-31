@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<g id="15-Compact">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#EAF0F8" stroke="none" stroke-width="1" opacity="1"/>
+<text x="235" y="62" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#163C84">窄栏工作台    /    960 × 780</text>
+<rect x="235" y="87" width="960" height="780" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M260 111H276V125H260ZM266 111V125" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="293" y="124" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#0F172A">技术问答</text>
+<line x1="236" y1="146" x2="1194" y2="146" stroke="#E2E8F0" stroke-width="1"/>
+<g id="ManualScope">
+<rect x="270" y="183" width="230" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M285.8 196.7H300.2V202.1H285.8ZM285.8 204.8H300.2V210.2H285.8ZM288.5 199.4H289.4M288.5 207.5H289.4" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="313" y="209" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">Dell PowerStore</text>
+<path d="M474 202L479 207L484 202" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="510" y="183" width="182" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="524" y="208" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">版本</text>
+<text x="567" y="209" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">4.0.1.3</text>
+<path d="M667 202L672 207L677 202" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="711" y="208" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">清除筛选</text>
+</g>
+<text x="271" y="318" font-family="Microsoft YaHei" font-size="24" font-weight="700" fill="#0F172A">上传支持材料时找不到采集路径，</text>
+<text x="271" y="360" font-family="Microsoft YaHei" font-size="24" font-weight="700" fill="#0F172A">要等多久再试？</text>
+<text x="271" y="425" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#0F172A">等待 5 分钟后重试上传。</text>
+<rect x="507" y="403" width="29" height="26" rx="6" fill="#EAF1FF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="517" y="421" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#1D4ED8">1</text>
+<rect x="271" y="470" width="160" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M294 485.5Q290.4 482.8 286.8 484.6V495.4Q290.4 493.6 294 496.3Q297.6 493.6 301.2 495.4V484.6Q297.6 482.8 294 485.5V496.3" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="313" y="496" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#334155">查看资料依据</text>
+<rect x="270" y="711" width="850" height="104" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="293" y="755" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#58697F">输入新问题…</text>
+<rect x="235" y="87" width="960" height="780" rx="12" fill="#081833" stroke="none" stroke-width="0" opacity="0.2"/>
+<rect x="710" y="87" width="485" height="780" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M749 121Q745 118 741 120V132Q745 130 749 133Q753 130 757 132V120Q753 118 749 121V133" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="778" y="134" font-family="Microsoft YaHei" font-size="19" font-weight="700" fill="#0F172A">资料依据</text>
+<path d="M1145 121L1157 133M1145 133L1157 121" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<line x1="710" y1="165" x2="1195" y2="165" stroke="#E2E8F0" stroke-width="1"/>
+<text x="740" y="216" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#0F172A">PowerStoreOS 4.0.1.3</text>
+<text x="740" y="249" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">Release Notes   /   第 15 页</text>
+<text x="740" y="337" font-family="Microsoft YaHei" font-size="21" font-weight="700" fill="#0F172A">MDT-345741</text>
+<text x="740" y="390" font-family="Arial" font-size="18" font-weight="400" fill="#334155">The upload support materials bundle</text>
+<text x="740" y="419" font-family="Arial" font-size="18" font-weight="400" fill="#334155">(svc_dc upload) service script may fail with</text>
+<text x="740" y="448" font-family="Arial" font-size="18" font-weight="400" fill="#334155">the following error:</text>
+<text x="740" y="477" font-family="Arial" font-size="18" font-weight="400" fill="#334155">No path was found for the data collection</text>
+<rect x="738" y="511" width="330" height="26" rx="0" fill="#FFF2C4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="740" y="530" font-family="Arial" font-size="18" font-weight="400" fill="#334155">Wait five minutes and retry the svc_dc</text>
+<rect x="738" y="540" width="166" height="26" rx="0" fill="#FFF2C4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="740" y="559" font-family="Arial" font-size="18" font-weight="400" fill="#334155">upload service script.</text>
+<text x="740" y="692" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">PowerStoreOS-4.0.1.3.pdf</text>
+<line x1="740" y1="749" x2="1164" y2="749" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="740" y="781" width="184" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<path d="M757.6 806.4L768.4 795.6M759.4 795.6H768.4V804.6" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="782" y="807" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">打开手册原文</text>
+<text x="1037" y="806" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#1D4ED8">查看官方来源</text>
+</g>
+</svg>

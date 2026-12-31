@@ -1,0 +1,14 @@
+{
+  "name": "omnidocqa-support-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node run.mjs",
+    "test:blind": "node run.mjs --blind",
+    "test:states": "node run.mjs --states"
+  },
+  "devDependencies": {
+    "@langton/playwright-kit": "file:test-support/vendor/langton-playwright-kit-1.1.0.tgz",
+    "playwright": "1.65.2"
+  }
+}

@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<g id="05-Compare">
+<g id="Navigation">
+<rect x="0" y="0" width="1440" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<line x1="0" y1="71" x2="1440" y2="71" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M29.4 29.7L42.5 23.9L55.5 29.7L42.5 35.5ZM29.4 35.5L42.5 41.3L55.5 35.5M29.4 41.3L42.5 47.1L55.5 41.3" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="69" y="45" font-family="Arial" font-size="23" font-weight="700" fill="#163C84">OmniDocQA</text>
+<line x1="218" y1="25" x2="218" y2="47" stroke="#E2E8F0" stroke-width="1"/>
+<text x="240" y="42" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#58697F">产品技术支持</text>
+<text x="432" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#1D4ED8">技术问答</text>
+<rect x="425" y="68" width="78" height="3" rx="1" fill="#FCAE18" stroke="none" stroke-width="1" opacity="1"/>
+<text x="554" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#334155">产品手册</text>
+<circle cx="1173" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1173 31V36L1177 38" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1193" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">本次记录</text>
+<line x1="1273" y1="26" x2="1273" y2="46" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="1308" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1305 33Q1305 30 1308 30Q1311 30 1311 33Q1311 35 1308 36V37M1308 41V41.2" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1328" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">使用说明</text>
+</g>
+<g id="ManualScope">
+<rect x="48" y="102" width="230" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M63.8 115.7H78.2V121.1H63.8ZM63.8 123.8H78.2V129.2H63.8ZM66.5 118.4H67.4M66.5 126.5H67.4" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="91" y="128" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">HPE MSA 2070/2072</text>
+<path d="M252 121L257 126L262 121" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="288" y="102" width="182" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="302" y="127" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">版本</text>
+<text x="345" y="128" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">不限版本</text>
+<path d="M445 121L450 126L455 121" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="489" y="127" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">清除筛选</text>
+</g>
+<rect x="1260" y="102" width="132" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M1283 115.7V128.3M1276.7 122H1289.3" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1302" y="128" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#334155">新建问答</text>
+<rect x="48" y="166" width="826" height="707" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<rect x="894" y="166" width="498" height="707" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="86" y="216" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#58697F">事件对照</text>
+<text x="86" y="264" font-family="Microsoft YaHei" font-size="27" font-weight="700" fill="#0F172A">事件 6.3 和 6.4 有什么区别？</text>
+<text x="86" y="301" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">HPE MSA 2070/2072    /    事件手册</text>
+<path d="M730.7 289.5H743.3M730.7 294H743.3M730.7 298.5H743.3" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="755" y="300" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#1D4ED8">检索过程</text>
+<line x1="86" y1="333" x2="836" y2="333" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="86" y="372" width="4" height="18" rx="2" fill="#FCAE18" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="388" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#0F172A">手册结论</text>
+<rect x="216" y="366" width="144" height="26" rx="6" fill="#E7F7F1" stroke="none" stroke-width="1" opacity="1"/>
+<text x="226" y="384" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#047857">模型已对照引用复核</text>
+<text x="86" y="435" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#0F172A">两个事件都发生在创建磁盘组时，处理方式不同。</text>
+<rect x="86" y="472" width="367" height="186" rx="12" fill="#F7FAFF" stroke="#1D4ED8" stroke-width="1.5" opacity="1"/>
+<text x="108" y="517" font-family="Arial" font-size="27" font-weight="700" fill="#0F172A">6.3</text>
+<rect x="172" y="495" width="118" height="26" rx="6" fill="#FFF5DF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="182" y="513" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#B45309">警告  Warning</text>
+<text x="108" y="559" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">离线初始化失败，磁盘组处于离线状态。</text>
+<text x="108" y="585" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">检查同一时间是否存在磁盘故障事件。</text>
+<text x="108" y="633" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#1D4ED8">查看资料 1</text>
+<path d="M196.4 621.2L201.2 626L196.4 630.8" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="469" y="472" width="367" height="186" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="491" y="517" font-family="Arial" font-size="27" font-weight="700" fill="#0F172A">6.4</text>
+<rect x="555" y="495" width="87" height="26" rx="6" fill="#EAF1FF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="565" y="513" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#1D4ED8">信息  Info</text>
+<text x="491" y="559" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">创建时立即失败。</text>
+<text x="491" y="585" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#334155">用户已收到反馈，无需额外操作。</text>
+<text x="491" y="633" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#1D4ED8">查看资料 2</text>
+<path d="M579.4 621.2L584.2 626L579.4 630.8" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<g id="Composer">
+<rect x="86" y="706" width="750" height="104" rx="12" fill="#FFFFFF" stroke="#B8C9E0" stroke-width="1" opacity="1"/>
+<text x="108" y="742" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#58697F">输入新问题，补充设备环境和报错…</text>
+<text x="108" y="789" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">每次查询独立</text>
+<text x="601" y="787" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">Ctrl + Enter</text>
+<rect x="715" y="755" width="103" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<path d="M738 781.3V768.7M732.6 774.1L738 768.7L743.4 774.1" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="757" y="781" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">发送</text>
+<text x="88" y="844" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">请按现场设备版本核对手册，涉及变更时遵循审批流程。</text>
+</g>
+<g id="Evidence">
+<path d="M932 201Q928 198 924 200V212Q928 210 932 213Q936 210 940 212V200Q936 198 932 201V213" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="953" y="213" font-family="Microsoft YaHei" font-size="19" font-weight="700" fill="#0F172A">资料依据</text>
+<path d="M1344 198H1360V212H1344ZM1354 198V212" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="922" y="262" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#1D4ED8">已引用  2</text>
+<text x="1026" y="262" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#58697F">检索结果</text>
+<line x1="894" y1="280" x2="1392" y2="280" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="922" y="277" width="68" height="3" rx="1" fill="#1D4ED8" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="922" y="300" width="442" height="76" rx="10" fill="#EAF1FF" stroke="#B9D1FF" stroke-width="1" opacity="1"/>
+<path d="M944.4 328.2H953.2L958.7 333.7V345.8H944.4ZM953.2 328.2V333.7H958.7M947.7 337H955.4M947.7 341.4H953.2" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="978" y="330" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#163C84">HPE MSA 2070/2072</text>
+<text x="978" y="356" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#334155">Event Descriptions   ·   第 16 页</text>
+<path d="M1326.7 337L1331.2 341.5L1339.3 332.5" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="922" y="416" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#58697F">原文节选</text>
+<line x1="1000" y1="411" x2="1364" y2="411" stroke="#E2E8F0" stroke-width="1"/>
+<text x="922" y="462" font-family="Arial" font-size="20" font-weight="700" fill="#0F172A">6.3   Warning</text>
+<text x="922" y="503" font-family="Arial" font-size="17" font-weight="400" fill="#334155">A failure occurred during disk group creation.</text>
+<text x="922" y="529" font-family="Arial" font-size="17" font-weight="400" fill="#334155">The disk group has a status of OFFL (offline).</text>
+<text x="922" y="555" font-family="Arial" font-size="17" font-weight="400" fill="#334155">Recommended action:</text>
+<text x="922" y="581" font-family="Arial" font-size="17" font-weight="400" fill="#334155">Look for another event logged at approximately</text>
+<rect x="919" y="610" width="388.4" height="24" rx="2" fill="#FFF2C4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="922" y="628" font-family="Arial" font-size="17" font-weight="400" fill="#334155">the same time that indicates a disk failure,</text>
+<rect x="919" y="636" width="259.4" height="24" rx="2" fill="#FFF2C4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="922" y="654" font-family="Arial" font-size="17" font-weight="400" fill="#334155">such as event 55, 58, or 412.</text>
+<text x="922" y="713" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">PDF   ·   dp00005399en_us.pdf</text>
+<line x1="922" y1="742" x2="1364" y2="742" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="922" y="772" width="182" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<path d="M939.6 797.4L950.4 786.6M941.4 786.6H950.4V795.6" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="964" y="798" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">打开手册原文</text>
+<path d="M1203.4 797.6L1213.6 787.4M1205.1 787.4H1213.6V795.9" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1226" y="798" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#1D4ED8">查看官方来源</text>
+<text x="922" y="844" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">请以厂商原文为准。</text>
+</g>
+</g>
+</svg>

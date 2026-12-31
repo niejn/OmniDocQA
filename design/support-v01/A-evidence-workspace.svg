@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="960" viewBox="0 0 1440 960">
+<rect x="0" y="0" width="1440" height="960" rx="0" fill="#F3F6FB" stroke="none"/>
+<g id="S01-Workspace-navigation">
+<rect x="0" y="0" width="232" height="960" rx="0" fill="#101D36" stroke="none"/>
+<g transform="translate(23 24) scale(1.125)" fill="none" stroke="#86B5FF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+<text x="60" y="46" font-size="22" fill="#FFFFFF" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">OmniDocQA</text>
+<rect x="17" y="86" width="198" height="44" rx="9" fill="#306AF0" stroke="none"/>
+<g transform="translate(54 97) scale(0.875)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" />
+  <path d="M12 5v14" /></g>
+<text x="84" y="114" font-size="16" fill="#FFFFFF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">新建问答</text>
+<rect x="15" y="158" width="202" height="42" rx="7" fill="#23395C" stroke="none"/>
+<rect x="15" y="168" width="3" height="22" rx="1" fill="#74A8FF" stroke="none"/>
+<g transform="translate(30 169) scale(0.8333333333333334)" fill="none" stroke="#C2D6F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2z" />
+  <path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1" /></g>
+<text x="65" y="185" font-size="15" fill="#FFFFFF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">技术问答</text>
+<g transform="translate(30 216) scale(0.8333333333333334)" fill="none" stroke="#C2D6F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m16 6 4 14" />
+  <path d="M12 6v14" />
+  <path d="M8 8v12" />
+  <path d="M4 4v16" /></g>
+<text x="65" y="232" font-size="15" fill="#B8C9E5" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">产品手册</text>
+<g transform="translate(30 263) scale(0.8333333333333334)" fill="none" stroke="#C2D6F9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" /></g>
+<text x="65" y="279" font-size="15" fill="#B8C9E5" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">我的收藏</text>
+<line x1="24" y1="321" x2="207" y2="321" stroke="#2B3953" stroke-width="1"/>
+<text x="28" y="358" font-size="13" fill="#8FA6C9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">最近提问</text>
+<g transform="translate(187 344) scale(0.7083333333333334)" fill="none" stroke="#8399BE" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" /></g>
+<rect x="15" y="376" width="202" height="65" rx="8" fill="#203455" stroke="none"/>
+<text x="29" y="402" font-size="14" fill="#FFFFFF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">集群无法添加两台设备</text>
+<text x="29" y="424" font-size="12" fill="#99AFD1" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">PowerStore   ·   2.0.0.0</text>
+<text x="29" y="479" font-size="14" fill="#CCDAF1" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">磁盘组初始化失败</text>
+<text x="29" y="501" font-size="12" fill="#99AFD1" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">HPE MSA   ·   2070</text>
+<text x="29" y="556" font-size="14" fill="#CCDAF1" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">升级后采集目标异常</text>
+<text x="29" y="578" font-size="12" fill="#99AFD1" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">Prometheus   ·   3.0.1</text>
+<text x="29" y="633" font-size="14" fill="#CCDAF1" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">管理页面加载失败</text>
+<text x="29" y="655" font-size="12" fill="#99AFD1" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">PowerStore   ·   3.0.0</text>
+<line x1="23" y1="875" x2="209" y2="875" stroke="#2B3953" stroke-width="1"/>
+<circle cx="43" cy="914" r="18" fill="#395277" stroke="none"/>
+<text x="43" y="919" font-size="14" fill="#FFFFFF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="middle">林</text>
+<text x="72" y="911" font-size="14" fill="#FFFFFF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">林工</text>
+<text x="72" y="932" font-size="12" fill="#95ACCF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">技术支持团队</text>
+<g transform="translate(186 904) scale(0.7916666666666666)" fill="none" stroke="#B6CAE8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+  <circle cx="12" cy="12" r="3" /></g>
+</g>
+<g id="S02-Scope-and-mode">
+<rect x="232" y="0" width="1208" height="76" rx="0" fill="#FFFFFF" stroke="none"/>
+<line x1="232" y1="76" x2="1440" y2="76" stroke="#DFE6F0" stroke-width="1"/>
+<g transform="translate(260 28) scale(0.75)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M9 3v18" /></g>
+<text x="299" y="45" font-size="17" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">技术问答</text>
+<text x="391" y="45" font-size="16" fill="#B1BCCC" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">/</text>
+<text x="417" y="45" font-size="15" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">集群无法添加两台设备</text>
+<rect x="1184" y="17" width="170" height="41" rx="8" fill="#EEF2F8" stroke="none"/>
+<rect x="1188" y="21" width="81" height="33" rx="6" fill="#FFFFFF" stroke="#DFE6F0"/>
+<g transform="translate(1198 29) scale(0.6666666666666666)" fill="none" stroke="#2359D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></g>
+<text x="1221" y="43" font-size="14" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">问答</text>
+<g transform="translate(1281 29) scale(0.6666666666666666)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8" />
+  <path d="m21 21-4.3-4.3" /></g>
+<text x="1303" y="43" font-size="14" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">搜索</text>
+<g transform="translate(1387 27) scale(0.9166666666666666)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
+  <path d="M12 17h.01" /></g>
+<rect x="232" y="77" width="1208" height="67" rx="0" fill="#FFFFFF" stroke="none"/>
+<line x1="232" y1="144" x2="1440" y2="144" stroke="#DFE6F0" stroke-width="1"/>
+<rect x="260" y="92" width="221" height="37" rx="6" fill="#FFFFFF" stroke="#DFE6F0"/>
+<text x="273" y="116" font-size="13" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">产品</text>
+<text x="304" y="116" font-size="14" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">Dell PowerStore</text>
+<g transform="translate(453 102) scale(0.6666666666666666)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></g>
+<rect x="495" y="92" width="193" height="37" rx="6" fill="#FFFFFF" stroke="#DFE6F0"/>
+<text x="508" y="116" font-size="13" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">系统版本</text>
+<text x="567" y="116" font-size="14" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">2.0.0.0</text>
+<g transform="translate(660 102) scale(0.6666666666666666)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></g>
+<rect x="702" y="92" width="180" height="37" rx="6" fill="#FFFFFF" stroke="#DFE6F0"/>
+<text x="715" y="116" font-size="13" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">资料</text>
+<text x="746" y="116" font-size="14" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">发行说明</text>
+<g transform="translate(854 102) scale(0.6666666666666666)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></g>
+<text x="911" y="116" font-size="14" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">清除筛选</text>
+</g>
+<g id="S03-Question-and-resolution">
+<rect x="258" y="166" width="708" height="599" rx="12" fill="#FFFFFF" stroke="#DFE6F0"/>
+<rect x="286" y="192" width="86" height="28" rx="6" fill="#E9F1FF" stroke="none"/>
+<text x="329.0" y="210.42" font-size="13" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">版本核对</text>
+<text x="285" y="260" font-size="27" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">MDT-272231 在 2.0.0.0 里还存在吗？</text>
+<text x="285" y="295" font-size="15" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">集群添加两台新设备时出现后端错误，想确认是否与已知问题有关。</text>
+<line x1="286" y1="320" x2="938" y2="320" stroke="#DFE6F0" stroke-width="1"/>
+<rect x="286" y="345" width="652" height="103" rx="9" fill="#EDF8F5" stroke="none"/>
+<g transform="translate(304 363) scale(0.9166666666666666)" fill="none" stroke="#087B65" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="m9 12 2 2 4-4" /></g>
+<text x="336" y="382" font-size="18" fill="#086751" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">官方列为已解决</text>
+<text x="306" y="420" font-size="15" fill="#214E46" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">PowerStoreOS 2.0.0.0 的发行说明已将该条目列入已解决问题。</text>
+<rect x="856" y="399" width="33" height="24" rx="5" fill="#D2EBE4" stroke="none"/>
+<text x="872.5" y="415.42" font-size="13" fill="#076D5A" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">1</text>
+<text x="285" y="492" font-size="18" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">现场仍然报错时，建议先核对</text>
+<circle cx="300" cy="528" r="13" fill="#EAF0FF" stroke="none"/>
+<text x="300" y="533" font-size="13" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">1</text>
+<text x="325" y="532" font-size="15" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">系统版本</text>
+<text x="405" y="532" font-size="15" fill="#475D7B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">确认当前版本和构建号是否为 2.0.0.0 / 1397847。</text>
+<circle cx="300" cy="582" r="13" fill="#EAF0FF" stroke="none"/>
+<text x="300" y="587" font-size="13" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">2</text>
+<text x="325" y="586" font-size="15" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">触发条件</text>
+<text x="405" y="586" font-size="15" fill="#475D7B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">比对报错原文，确认是否发生在同时添加两台设备时。</text>
+<circle cx="300" cy="636" r="13" fill="#EAF0FF" stroke="none"/>
+<text x="300" y="641" font-size="13" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="middle">3</text>
+<text x="325" y="640" font-size="15" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">后续处理</text>
+<text x="405" y="640" font-size="15" fill="#475D7B" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">若条件一致仍复现，保留日志和时间点，提交厂商支持核查。</text>
+<line x1="286" y1="680" x2="938" y2="680" stroke="#DFE6F0" stroke-width="1"/>
+<g transform="translate(287 710) scale(0.75)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+  <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></g>
+<text x="314" y="725" font-size="14" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">复制</text>
+<g transform="translate(376 710) scale(0.75)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z" /></g>
+<text x="403" y="725" font-size="14" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">收藏</text>
+<g transform="translate(523 710) scale(0.75)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z" />
+  <line x1="4" x2="4" y1="22" y2="15" /></g>
+<text x="550" y="725" font-size="14" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">引用有误</text>
+<text x="762" y="725" font-size="14" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">有帮助吗？</text>
+<g transform="translate(862 709) scale(0.75)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v12" />
+  <path d="M15 5.88 14 10h5.83a2 2 0 0 1 1.92 2.56l-2.33 8A2 2 0 0 1 17.5 22H4a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h2.76a2 2 0 0 0 1.79-1.11L12 2a3.13 3.13 0 0 1 3 3.88Z" /></g>
+<g transform="translate(907 709) scale(0.75)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 14V2" />
+  <path d="M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z" /></g>
+</g>
+<g id="S04-Follow-up">
+<rect x="258" y="784" width="708" height="133" rx="12" fill="#FFFFFF" stroke="#ADC5F3"/>
+<text x="282" y="820" font-size="16" fill="#7184A2" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">继续提问，例如如何核对当前构建号？</text>
+<g transform="translate(282 865) scale(0.75)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.234 20.252 21 12.3" />
+  <path d="m16 6-8.414 8.586a2 2 0 0 0 0 2.828 2 2 0 0 0 2.828 0l8.414-8.586a4 4 0 0 0 0-5.656 4 4 0 0 0-5.656 0l-8.415 8.585a6 6 0 1 0 8.486 8.486" /></g>
+<text x="312" y="880" font-size="14" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">附加日志</text>
+<text x="722" y="882" font-size="13" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">Ctrl + Enter</text>
+<rect x="830" y="853" width="113" height="44" rx="8" fill="#2359D9" stroke="none"/>
+<text x="855" y="881" font-size="15" fill="#FFFFFF" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">发送</text>
+<g transform="translate(900 865) scale(0.8333333333333334)" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7" />
+  <path d="M12 19V5" /></g>
+<text x="613" y="942" font-size="12" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="500" text-anchor="middle">请按实际设备版本核对文档，涉及变更时遵循现场审批流程。</text>
+</g>
+<g id="S05-Evidence-panel">
+<rect x="986" y="166" width="430" height="751" rx="12" fill="#FFFFFF" stroke="#DFE6F0"/>
+<text x="1010" y="208" font-size="18" fill="#172641" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">资料依据</text>
+<g transform="translate(1368 191) scale(0.7916666666666666)" fill="none" stroke="#62738C" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" />
+  <path d="M15 3v18" />
+  <path d="m8 9 3 3-3 3" /></g>
+<text x="1010" y="255" font-size="15" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">已引用  1</text>
+<text x="1122" y="255" font-size="15" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">检索结果</text>
+<line x1="986" y1="272" x2="1416" y2="272" stroke="#DFE6F0" stroke-width="1"/>
+<line x1="1010" y1="271" x2="1081" y2="271" stroke="#2359D9" stroke-width="3"/>
+<rect x="1008" y="297" width="386" height="73" rx="8" fill="#F0F5FF" stroke="#CBDAF6"/>
+<g transform="translate(1024 319) scale(1.0)" fill="none" stroke="#2359D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z" />
+  <path d="M14 2v4a2 2 0 0 0 2 2h4" />
+  <path d="M10 9H8" />
+  <path d="M16 13H8" />
+  <path d="M16 17H8" /></g>
+<text x="1061" y="325" font-size="16" fill="#172641" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">PowerStore Release Notes</text>
+<text x="1061" y="351" font-size="13" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">2.0.0.0    ·    第 16 页    ·    PDF</text>
+<rect x="1008" y="392" width="386" height="386" rx="8" fill="#F2F5F9" stroke="none"/>
+<rect x="1025" y="410" width="352" height="348" rx="2" fill="#FFFFFF" stroke="#DFE6F0"/>
+<text x="1047" y="439" font-size="12" fill="#62738C" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">DELL EMC     /     PowerStore</text>
+<line x1="1047" y1="452" x2="1355" y2="452" stroke="#DFE6F0" stroke-width="1"/>
+<text x="1047" y="489" font-size="20" fill="#163960" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">Resolved Issues</text>
+<text x="1047" y="517" font-size="12" fill="#62738C" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">Issue ID</text>
+<text x="1163" y="517" font-size="12" fill="#62738C" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">Category</text>
+<rect x="1046" y="529" width="310" height="122" rx="3" fill="#FFF2C2" stroke="none"/>
+<rect x="1046" y="529" width="3" height="122" rx="0" fill="#DFA32D" stroke="none"/>
+<text x="1057" y="553" font-size="14" fill="#172641" font-family="Arial, Noto Sans SC, sans-serif" font-weight="700" text-anchor="start">MDT-272231</text>
+<text x="1163" y="553" font-size="14" fill="#172641" font-family="Arial, Noto Sans SC, sans-serif" font-weight="500" text-anchor="start">Hardware</text>
+<text x="1057" y="580" font-size="14" fill="#34435D" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">Cluster cannot add two new appliances</text>
+<text x="1057" y="603" font-size="14" fill="#34435D" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">“The system encountered unexpected</text>
+<text x="1057" y="626" font-size="14" fill="#34435D" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">backend errors…”</text>
+<text x="1047" y="687" font-size="12" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">原文节选</text>
+<line x1="1047" y1="704" x2="1356" y2="704" stroke="#DFE6F0" stroke-width="1"/>
+<text x="1048" y="731" font-size="12" fill="#62738C" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">PowerStoreOS 2.0.0.0</text>
+<text x="1332" y="731" font-size="12" fill="#62738C" font-family="Arial, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">16</text>
+<rect x="1009" y="799" width="384" height="44" rx="7" fill="#FFFFFF" stroke="#B4C8EB"/>
+<g transform="translate(1114 812) scale(0.75)" fill="none" stroke="#2359D9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6" />
+  <path d="M10 14 21 3" />
+  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /></g>
+<text x="1144" y="827" font-size="15" fill="#2359D9" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="600" text-anchor="start">打开手册原文</text>
+<text x="1011" y="880" font-size="13" fill="#62738C" font-family="Microsoft YaHei, Noto Sans SC, sans-serif" font-weight="400" text-anchor="start">文档修订 A04     ·     2021 年 9 月</text>
+</g>
+</svg>

@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<g id="06-Search">
+<g id="Navigation">
+<rect x="0" y="0" width="1440" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<line x1="0" y1="71" x2="1440" y2="71" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M29.4 29.7L42.5 23.9L55.5 29.7L42.5 35.5ZM29.4 35.5L42.5 41.3L55.5 35.5M29.4 41.3L42.5 47.1L55.5 41.3" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="69" y="45" font-family="Arial" font-size="23" font-weight="700" fill="#163C84">OmniDocQA</text>
+<line x1="218" y1="25" x2="218" y2="47" stroke="#E2E8F0" stroke-width="1"/>
+<text x="240" y="42" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#58697F">产品技术支持</text>
+<text x="432" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#334155">技术问答</text>
+<text x="554" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#1D4ED8">产品手册</text>
+<rect x="547" y="68" width="78" height="3" rx="1" fill="#FCAE18" stroke="none" stroke-width="1" opacity="1"/>
+<circle cx="1173" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1173 31V36L1177 38" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1193" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">本次记录</text>
+<line x1="1273" y1="26" x2="1273" y2="46" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="1308" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1305 33Q1305 30 1308 30Q1311 30 1311 33Q1311 35 1308 36V37M1308 41V41.2" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1328" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">使用说明</text>
+</g>
+<g id="ManualScope">
+<rect x="48" y="102" width="230" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M63.8 115.7H78.2V121.1H63.8ZM63.8 123.8H78.2V129.2H63.8ZM66.5 118.4H67.4M66.5 126.5H67.4" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="91" y="128" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">Prometheus</text>
+<path d="M252 121L257 126L262 121" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="288" y="102" width="182" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="302" y="127" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">版本</text>
+<text x="345" y="128" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">3.0.1</text>
+<path d="M445 121L450 126L455 121" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="489" y="127" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">清除筛选</text>
+</g>
+<rect x="1260" y="102" width="132" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M1283 115.7V128.3M1276.7 122H1289.3" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1302" y="128" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#334155">重新搜索</text>
+<rect x="48" y="166" width="826" height="707" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<rect x="894" y="166" width="498" height="707" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<rect x="86" y="201" width="4" height="18" rx="2" fill="#FCAE18" stroke="none" stroke-width="1" opacity="1"/>
+<text x="100" y="217" font-family="Microsoft YaHei" font-size="18" font-weight="700" fill="#0F172A">搜索产品手册</text>
+<rect x="86" y="249" width="748" height="58" rx="9" fill="#FFFFFF" stroke="#B3C9EA" stroke-width="1" opacity="1"/>
+<circle cx="113.5" cy="275.5" r="6.5" fill="none" stroke="#58697F" stroke-width="1.65"/>
+<path d="M118 280L123 285" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="144" y="285" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#0F172A">fallback_scrape_protocol</text>
+<rect x="728" y="258" width="96" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<circle cx="749.65" cy="276.65" r="5.8500000000000005" fill="none" stroke="#FFFFFF" stroke-width="1.65"/>
+<path d="M753.7 280.7L758.2 285.2" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="770" y="284" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">搜索</text>
+<text x="86" y="352" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#0F172A">3 条结果</text>
+<text x="615" y="352" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">仅检索原文，不生成回答</text>
+<rect x="86" y="381" width="748" height="129" rx="10" fill="#F6F9FF" stroke="#7C9FF4" stroke-width="1" opacity="1"/>
+<rect x="106" y="400" width="28" height="26" rx="6" fill="#EAF1FF" stroke="none" stroke-width="1" opacity="1"/>
+<text x="116" y="418" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#1D4ED8">1</text>
+<text x="151" y="421" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#0F172A">Prometheus 3.0.1   /   配置参考</text>
+<text x="151" y="454" font-family="Arial" font-size="16" font-weight="400" fill="#334155">[ fallback_scrape_protocol: &lt;string> ]</text>
+<text x="151" y="484" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">configuration.md     ·     Markdown</text>
+<path d="M798 439L804 445L798 451" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="86" y="526" width="748" height="129" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<rect x="106" y="545" width="28" height="26" rx="6" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<text x="116" y="563" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#58697F">2</text>
+<text x="151" y="566" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#0F172A">Prometheus 3.0.1   /   迁移指南</text>
+<text x="151" y="599" font-family="Arial" font-size="16" font-weight="400" fill="#334155">If a scrape target is not providing the correct Content-Type header…</text>
+<text x="151" y="629" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">migration.md     ·     Markdown</text>
+<path d="M798 584L804 590L798 596" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="86" y="671" width="748" height="129" rx="10" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<rect x="106" y="690" width="28" height="26" rx="6" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<text x="116" y="708" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#58697F">3</text>
+<text x="151" y="711" font-family="Microsoft YaHei" font-size="17" font-weight="700" fill="#0F172A">Prometheus 3.0.1   /   版本变更</text>
+<text x="151" y="744" font-family="Arial" font-size="16" font-weight="400" fill="#334155">Add ability to specify a fallback_scrape_protocol in the scrape config.</text>
+<text x="151" y="774" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">CHANGELOG.md     ·     Markdown</text>
+<path d="M798 729L804 735L798 741" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<g id="Evidence">
+<path d="M932 201Q928 198 924 200V212Q928 210 932 213Q936 210 940 212V200Q936 198 932 201V213" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="953" y="213" font-family="Microsoft YaHei" font-size="19" font-weight="700" fill="#0F172A">资料依据</text>
+<path d="M1344 198H1360V212H1344ZM1354 198V212" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="922" y="262" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#1D4ED8">检索结果</text>
+<line x1="894" y1="280" x2="1392" y2="280" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="922" y="277" width="68" height="3" rx="1" fill="#1D4ED8" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="922" y="300" width="442" height="76" rx="10" fill="#EAF1FF" stroke="#B9D1FF" stroke-width="1" opacity="1"/>
+<path d="M944.4 328.2H953.2L958.7 333.7V345.8H944.4ZM953.2 328.2V333.7H958.7M947.7 337H955.4M947.7 341.4H953.2" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="978" y="330" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#163C84">Prometheus 3.0.1</text>
+<text x="978" y="356" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#334155">配置参考   ·   Markdown</text>
+<path d="M1326.7 337L1331.2 341.5L1339.3 332.5" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="922" y="416" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#58697F">原文节选</text>
+<line x1="1000" y1="411" x2="1364" y2="411" stroke="#E2E8F0" stroke-width="1"/>
+<text x="922" y="462" font-family="Arial" font-size="20" font-weight="700" fill="#0F172A">fallback_scrape_protocol</text>
+<text x="922" y="503" font-family="Arial" font-size="17" font-weight="400" fill="#334155"># The protocol to use if the scrape target</text>
+<text x="922" y="529" font-family="Arial" font-size="17" font-weight="400" fill="#334155"># returns a blank, unparseable, or otherwise</text>
+<text x="922" y="555" font-family="Arial" font-size="17" font-weight="400" fill="#334155"># invalid Content-Type.</text>
+<rect x="919" y="563" width="336.8" height="24" rx="2" fill="#FFF2C4" stroke="none" stroke-width="1" opacity="1"/>
+<text x="922" y="581" font-family="Arial" font-size="17" font-weight="400" fill="#334155">[ fallback_scrape_protocol: &lt;string> ]</text>
+<text x="922" y="713" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">configuration.md</text>
+<line x1="922" y1="742" x2="1364" y2="742" stroke="#E2E8F0" stroke-width="1"/>
+<rect x="922" y="772" width="182" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<path d="M939.6 797.4L950.4 786.6M941.4 786.6H950.4V795.6" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="964" y="798" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">打开手册原文</text>
+<path d="M1203.4 797.6L1213.6 787.4M1205.1 787.4H1213.6V795.9" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1226" y="798" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#1D4ED8">查看官方来源</text>
+<text x="922" y="844" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">请以厂商原文为准。</text>
+</g>
+</g>
+</svg>

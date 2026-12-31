@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<g id="12-Unmatched">
+<g id="Navigation">
+<rect x="0" y="0" width="1440" height="72" rx="0" fill="#FFFFFF" stroke="none" stroke-width="1" opacity="1"/>
+<line x1="0" y1="71" x2="1440" y2="71" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M29.4 29.7L42.5 23.9L55.5 29.7L42.5 35.5ZM29.4 35.5L42.5 41.3L55.5 35.5M29.4 41.3L42.5 47.1L55.5 41.3" stroke="#163C84" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="69" y="45" font-family="Arial" font-size="23" font-weight="700" fill="#163C84">OmniDocQA</text>
+<line x1="218" y1="25" x2="218" y2="47" stroke="#E2E8F0" stroke-width="1"/>
+<text x="240" y="42" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#58697F">产品技术支持</text>
+<text x="432" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="700" fill="#1D4ED8">技术问答</text>
+<rect x="425" y="68" width="78" height="3" rx="1" fill="#FCAE18" stroke="none" stroke-width="1" opacity="1"/>
+<text x="554" y="43" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#334155">产品手册</text>
+<circle cx="1173" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1173 31V36L1177 38" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1193" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">本次记录</text>
+<line x1="1273" y1="26" x2="1273" y2="46" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="1308" cy="36" r="8.5" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M1305 33Q1305 30 1308 30Q1311 30 1311 33Q1311 35 1308 36V37M1308 41V41.2" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1328" y="42" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">使用说明</text>
+</g>
+<g id="ManualScope">
+<rect x="48" y="102" width="230" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M63.8 115.7H78.2V121.1H63.8ZM63.8 123.8H78.2V129.2H63.8ZM66.5 118.4H67.4M66.5 126.5H67.4" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="91" y="128" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">Dell PowerStore</text>
+<path d="M252 121L257 126L262 121" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="288" y="102" width="182" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="302" y="127" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">版本</text>
+<text x="345" y="128" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">2.0.0.0</text>
+<path d="M445 121L450 126L455 121" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="489" y="127" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">清除筛选</text>
+</g>
+<rect x="1260" y="102" width="132" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M1283 115.7V128.3M1276.7 122H1289.3" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1302" y="128" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#334155">新建问答</text>
+<rect x="307" y="166" width="826" height="707" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="354" y="219" font-family="Microsoft YaHei" font-size="20" font-weight="700" fill="#0F172A">MDT-345741 上传支持材料失败，要等多久再试？</text>
+<line x1="353" y1="256" x2="1087" y2="256" stroke="#E2E8F0" stroke-width="1"/>
+<circle cx="720" cy="361" r="36" fill="#EAF1FF" stroke="none" stroke-width="1"/>
+<circle cx="717.6" cy="358.6" r="10.4" fill="none" stroke="#1D4ED8" stroke-width="1.65"/>
+<path d="M724.8 365.8L732.8 373.8" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="588" y="456" font-family="Microsoft YaHei" font-size="24" font-weight="700" fill="#0F172A">当前版本未找到匹配条目</text>
+<text x="540" y="501" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#58697F">请核对故障编号或切换版本，不会自动扩大检索范围。</text>
+<rect x="676" y="545" width="88" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<text x="692" y="571" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">修改筛选</text>
+<rect x="349" y="706" width="740" height="104" rx="12" fill="#FCFDFE" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="369" y="745" font-family="Microsoft YaHei" font-size="16" font-weight="400" fill="#334155">MDT-345741 上传支持材料失败，要等多久再试？</text>
+<text x="369" y="786" font-family="Microsoft YaHei" font-size="13" font-weight="400" fill="#58697F">Ctrl + Enter</text>
+<rect x="964" y="757" width="102" height="40" rx="8" fill="#163C84" stroke="#163C84" stroke-width="1" opacity="1"/>
+<path d="M987 783.3V770.7M981.6 776.1L987 770.7L992.4 776.1" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="1006" y="783" font-family="Microsoft YaHei" font-size="14" font-weight="700" fill="#FFFFFF">发送</text>
+</g>
+</svg>

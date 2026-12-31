@@ -2,7 +2,7 @@
 
 Offline (no Milvus server). Layers covered:
 
-1. ``rrf_scores`` / ``rrf_fuse`` (tools/llamaindex_retrieval.py) implement the
+1. ``rrf_scores`` / ``rrf_fuse`` (tools/rank_fusion.py) implement the
    Milvus RRFRanker formula: ``score = Σ 1/(k + rank)`` with ``rank`` starting
    at 1 within each list. pymilvus 2.6's ``RRFRanker`` only serializes
    ``{"strategy": "rrf", "params": {"k": ...}}`` — the summation happens
@@ -26,17 +26,7 @@ from __future__ import annotations
 import asyncio
 
 import pytest
-from core.config import config
-from pymilvus import RRFRanker
-from tools import milvus_store
-from tools.llamaindex_retrieval import (
-    NodeHybridRetriever,
-    reciprocal_rank_fusion,
-    rrf_fuse,
-    rrf_scores,
-)
-from tools.retrieval_backends.dense_milvus import MilvusDenseBackend
-from tools.retrieval_backends.sparse_milvus import MilvusSparseBackend
+from tools.rank_fusion import RRF_K, reciprocal_rank_fusion, rrf_fuse, rrf_scores
 
 # ── reference implementation, written from the Milvus RRF docs formula ──
 
@@ -99,12 +89,28 @@ def test_rrf_fuse_exact_tie_keeps_first_appearance():
     assert rrf_fuse([[]]) == []
 
 
-def test_rrf_fuse_matches_milvus_rrfranker_reference_on_synthetic_combos():
+def test_rrf_support_page_keys():
+    # 同页码在不同版本中必须独立计分。测试只用内存数据，失败时 pytest 输出实际排序。
+    # The same page in different versions must score independently. Only in-memory
+    # data is used. Pytest reports unexpected ordering without changing any index.
+    a = ("manual.pdf", "16", "2.0.0.0")
+    b = ("manual.pdf", "16", "2.0.1.1")
+    assert RRF_K == 60
+    assert rrf_fuse([[a, b], [b]]) == [b, a]
+
+
+def test_milvus_rrfranker_payload():
+    # 只有客户端协议测试需要 Milvus SDK，离线公式测试始终执行。
+    # Only this payload check requires the client SDK. Offline formula tests always run.
+    RRFRanker = pytest.importorskip("pymilvus").RRFRanker
     # The RRFRanker payload reaching the server must carry k=60 (the constant
     # rrf_scores/rrf_fuse use); the summation itself runs server-side.
     assert RRFRanker().dict() == {"strategy": "rrf", "params": {"k": 60}}
     assert RRFRanker(k=60).dict() == {"strategy": "rrf", "params": {"k": 60}}
 
+
+
+def test_rrf_fuse_matches_milvus_rrfranker_reference_on_synthetic_combos():
     # Multi-way combos: 2-3 lists, overlaps, missing keys, different lengths.
     combos: list[list[list[str]]] = [
         [["d1", "d2", "d3", "d4"], ["s1", "d2", "d3"]],
@@ -182,6 +188,25 @@ def test_reciprocal_rank_fusion_ties_break_by_level_descending():
 # ── FUSION_BACKEND routing seam (NodeHybridRetriever._dense_sparse_fused) ───
 
 
+@pytest.fixture
+def legacy_config():
+    # 在测试旧检索路由时才加载可选依赖，完全不连接数据库。缺少依赖时 pytest 报告跳过，
+    # 有依赖时必须确认旧模块仍导出同一组函数，再测试路由以区分导入和排序错误。
+    # Load optional packages only for legacy routing tests. No server is contacted.
+    # Missing packages appear as skips. Verify re-exports before exercising routing
+    # so an import regression is distinguishable from a ranking failure.
+    pytest.importorskip("pymilvus")
+    pytest.importorskip("llama_index.core")
+    from core.config import config
+    from tools import llamaindex_retrieval as legacy
+
+    assert legacy.RRF_K == RRF_K
+    assert legacy.rrf_scores is rrf_scores
+    assert legacy.rrf_fuse is rrf_fuse
+    assert legacy.reciprocal_rank_fusion is reciprocal_rank_fusion
+    return config
+
+
 class FakeDenseBackend:
     def __init__(self) -> None:
         self.calls: list[dict] = []
@@ -215,8 +240,10 @@ class FakeSparseBackend:
         return [_item("s1", 0, sparse_score=12.0), _item("d1", 0, sparse_score=4.0)]
 
 
-def _bare_retriever() -> tuple[NodeHybridRetriever, FakeDenseBackend, FakeSparseBackend]:
+def _bare_retriever():
     """NodeHybridRetriever without __init__ (no llama_index/callback wiring)."""
+    from tools.llamaindex_retrieval import NodeHybridRetriever
+
     retriever = object.__new__(NodeHybridRetriever)
     dense, sparse = FakeDenseBackend(), FakeSparseBackend()
     retriever.document_ids = [9]
@@ -225,7 +252,8 @@ def _bare_retriever() -> tuple[NodeHybridRetriever, FakeDenseBackend, FakeSparse
     return retriever, dense, sparse
 
 
-def test_dense_sparse_fused_app_backend_default_unchanged(monkeypatch: pytest.MonkeyPatch):
+def test_dense_sparse_fused_app_backend_default_unchanged(legacy_config, monkeypatch: pytest.MonkeyPatch):
+    config = legacy_config
     monkeypatch.setattr(config, "fusion_backend", "app")
     retriever, dense, sparse = _bare_retriever()
     dense_hits, sparse_hits, fused, server_fused = asyncio.run(
@@ -266,8 +294,9 @@ def test_dense_sparse_fused_app_backend_default_unchanged(monkeypatch: pytest.Mo
 
 
 def test_dense_sparse_fused_milvus_mode_falls_back_without_milvus_backends(
-    monkeypatch: pytest.MonkeyPatch,
+    legacy_config, monkeypatch: pytest.MonkeyPatch,
 ):
+    config = legacy_config
     monkeypatch.setattr(config, "fusion_backend", "milvus")
     retriever, dense, sparse = _bare_retriever()
     # Fakes are not the Milvus pair → must degrade to app fusion, not fail.
@@ -288,10 +317,17 @@ def test_dense_sparse_fused_milvus_mode_falls_back_without_milvus_backends(
 
 
 def test_dense_sparse_fused_milvus_mode_routes_to_hybrid_search(
-    monkeypatch: pytest.MonkeyPatch,
+    legacy_config, monkeypatch: pytest.MonkeyPatch,
 ):
+    config = legacy_config
     monkeypatch.setattr(config, "fusion_backend", "milvus")
+    from tools.llamaindex_retrieval import NodeHybridRetriever
+
     retriever = object.__new__(NodeHybridRetriever)
+    from tools import milvus_store
+    from tools.retrieval_backends.dense_milvus import MilvusDenseBackend
+    from tools.retrieval_backends.sparse_milvus import MilvusSparseBackend
+
     retriever.document_ids = [9]
     retriever.dense_backend = MilvusDenseBackend()
     retriever.sparse_backend = MilvusSparseBackend()
@@ -347,10 +383,17 @@ def test_dense_sparse_fused_milvus_mode_routes_to_hybrid_search(
 
 
 def test_dense_sparse_fused_milvus_mode_degrades_on_backend_error(
-    monkeypatch: pytest.MonkeyPatch,
+    legacy_config, monkeypatch: pytest.MonkeyPatch,
 ):
+    config = legacy_config
     monkeypatch.setattr(config, "fusion_backend", "milvus")
+    from tools.llamaindex_retrieval import NodeHybridRetriever
+
     retriever = object.__new__(NodeHybridRetriever)
+    from tools import milvus_store
+    from tools.retrieval_backends.dense_milvus import MilvusDenseBackend
+    from tools.retrieval_backends.sparse_milvus import MilvusSparseBackend
+
     retriever.document_ids = [9]
     retriever.dense_backend = MilvusDenseBackend()
     retriever.sparse_backend = MilvusSparseBackend()

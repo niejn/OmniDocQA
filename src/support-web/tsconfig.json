@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "noEmit": true,
+    "skipLibCheck": true,
+    "isolatedModules": true,
+    "types": ["vite/client"],
+    "paths": { "#build/ui/*": ["./node_modules/.nuxt-ui/ui/*"] }
+  },
+  "include": ["src/**/*.ts","src/**/*.vue","auto-imports.d.ts","components.d.ts","vite.config.ts"]
+}

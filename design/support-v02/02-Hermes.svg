@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="920" viewBox="0 0 1440 920">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<g id="02-Hermes">
+<rect x="0" y="0" width="1440" height="920" rx="0" fill="#F3F7FF" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="240" y="10" width="1190" height="900" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M22 27H38V41H22ZM28 27V41" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="58" y="40" font-family="Arial" font-size="19" font-weight="700" fill="#0F172A">OmniDocQA</text>
+<rect x="14" y="80" width="212" height="42" rx="10" fill="#E1EAFF" stroke="none" stroke-width="1" opacity="1"/>
+<path d="M40 94.7V107.3M33.7 101H46.3" stroke="#1D4ED8" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="61" y="106" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#1D4ED8">新建问答</text>
+<path d="M40 148.5Q36.4 145.8 32.8 147.6V158.4Q36.4 156.6 40 159.3Q43.6 156.6 47.2 158.4V147.6Q43.6 145.8 40 148.5V159.3" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="61" y="159" font-family="Microsoft YaHei" font-size="15" font-weight="400" fill="#0F172A">产品手册</text>
+<text x="30" y="225" font-family="Microsoft YaHei" font-size="13" font-weight="700" fill="#58697F">最近提问</text>
+<circle cx="197.225" cy="218.225" r="5.5249999999999995" fill="none" stroke="#58697F" stroke-width="1.65"/>
+<path d="M201.1 222.1L205.3 226.3" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="30" y="271" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#0F172A">上传支持材料时找不到采…</text>
+<text x="30" y="294" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#58697F">Dell PowerStore</text>
+<text x="30" y="338" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#0F172A">创建磁盘组失败，如何区…</text>
+<text x="30" y="361" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#58697F">HPE MSA 2070/2072</text>
+<text x="30" y="405" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#0F172A">如何设置 fallba…</text>
+<text x="30" y="428" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#58697F">Prometheus</text>
+<text x="30" y="472" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#0F172A">SMB 客户端无法连接…</text>
+<text x="30" y="495" font-family="Microsoft YaHei" font-size="12" font-weight="400" fill="#58697F">Dell PowerStore</text>
+<path d="M31.7 858.3H45.3M34.3 858.3L35.1 869.3H41.9L42.8 858.3M36.8 855.7H40.2M37.6 860.8V865.9M39.4 860.8V865.9" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="58" y="869" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">清空本次历史</text>
+<text x="263" y="40" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">技术问答</text>
+<circle cx="1390" cy="34" r="8.5" fill="none" stroke="#58697F" stroke-width="1.65"/>
+<path d="M1387 31Q1387 28 1390 28Q1393 28 1393 31Q1393 33 1390 34V35M1390 39V39.2" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<line x1="242" y1="58" x2="1428" y2="58" stroke="#E2E8F0" stroke-width="1"/>
+<path d="M809.3 213.8L830 204.6L850.7 213.8L830 223ZM809.3 223L830 232.2L850.7 223M809.3 232.2L830 241.4L850.7 232.2" stroke="#0053FD" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="658" y="303" font-family="Microsoft YaHei" font-size="33" font-weight="700" fill="#0F172A">你想排查什么问题？</text>
+<rect x="455" y="344" width="760" height="176" rx="24" fill="#F4F7FA" stroke="none" stroke-width="1" opacity="1"/>
+<rect x="455" y="340" width="760" height="176" rx="22" fill="#FFFFFF" stroke="#C9D4E5" stroke-width="1" opacity="1"/>
+<text x="481" y="392" font-family="Microsoft YaHei" font-size="18" font-weight="400" fill="#58697F">输入故障现象或报错原文…</text>
+<g id="ManualScope">
+<rect x="480" y="452" width="230" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M495.8 465.7H510.2V471.1H495.8ZM495.8 473.8H510.2V479.2H495.8ZM498.5 468.4H499.4M498.5 476.5H499.4" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="523" y="478" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">Dell PowerStore</text>
+<path d="M684 471L689 476L694 471" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<rect x="720" y="452" width="182" height="40" rx="8" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<text x="734" y="477" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">版本</text>
+<text x="777" y="478" font-family="Microsoft YaHei" font-size="15" font-weight="700" fill="#0F172A">4.0.1.3</text>
+<path d="M877 471L882 476L887 471" stroke="#58697F" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="921" y="477" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">清除筛选</text>
+</g>
+<circle cx="1164" cy="472" r="22" fill="#0053FD" stroke="none" stroke-width="1"/>
+<path d="M1164 479V465M1158 471L1164 465L1170 471" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="595" y="564" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#58697F">每次查询独立，请在问题中写明产品和故障背景。</text>
+<rect x="566" y="611" width="165" height="44" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M588.4 625.7H595.2L599.5 630V639.3H588.4ZM595.2 625.7V630H599.5M591 632.5H596.9M591 635.9H595.2" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="615" y="639" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">如何创建卷？</text>
+<rect x="747" y="611" width="165" height="44" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<path d="M774.5 625.7L782.1 639.3H766.9ZM774.5 630.8V633.4M774.5 635.9V636.8" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="796" y="639" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">对比两个事件</text>
+<rect x="928" y="611" width="165" height="44" rx="22" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="1" opacity="1"/>
+<circle cx="955.5" cy="632.5" r="7.225" fill="none" stroke="#334155" stroke-width="1.65"/>
+<path d="M955.5 628.3V632.5L958.9 634.2" stroke="#334155" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" fill="none"/>
+<text x="977" y="639" font-family="Microsoft YaHei" font-size="14" font-weight="400" fill="#334155">核对修复版本</text>
+</g>
+</svg>
